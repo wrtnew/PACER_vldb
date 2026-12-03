@@ -1,0 +1,8 @@
+numpy>=1.26
+torch>=2.4
+torcheval>=0.0.7
+PyYAML>=6.0
+scikit-learn>=1.4
+imbalanced-learn>=0.12
+pyts>=0.13
+psutil>=5.9
